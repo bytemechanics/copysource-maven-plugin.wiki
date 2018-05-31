@@ -1,1 +1,1 @@
-Welcome to the copysource-maven-plugin wiki!
+Maven pluguin to copy and repackage sources to reduce library dependencies
