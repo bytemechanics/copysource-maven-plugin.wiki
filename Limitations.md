@@ -1,0 +1,3 @@
+Copysource works repackaging source classes and adding as generated-sources, this approach simplifies the plugin source and allow to see the source classes to the developer, but at the same time has some drawbacks:
+* Can not import classes from libraries that doesn't publish the source-code
+* Can not import classes from libraries that uses classifiers (source code is stored in maven repository with "source" classifier, therefore it's if classifier is used by library it's impossible to know which version correspond the source)
