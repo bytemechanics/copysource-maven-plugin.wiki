@@ -4,6 +4,13 @@ Maven plugin to copy and repackage sources to reduce library dependencies
 
 _**IMPORTANT NOTE: We strongly recommends to use this plugin only for libraries, for final projects if you want to build a uber-jar Maven already has it's shade plugin that works perfectly**_
 
+## Goals
+Available goals:
+* copy-classes: Copy classes to generated-sources
+  (See [Getting Started](Getting Started))
+* copy-test-classes: Copy classes to generated-test-sources
+  (See [How to: Copy classes for test only](How to: Copy classes for test only))
+
 ## Limitations
 Copy-source works repackaging source classes and adding as generated-sources, this approach simplifies the plugin source and allow to see the source classes to the developer, but at the same time has some drawbacks:
 * Can not import classes from libraries that doesn't publish the source-code
