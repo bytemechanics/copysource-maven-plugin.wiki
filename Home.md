@@ -6,9 +6,9 @@ _**IMPORTANT NOTE: We strongly recommends to use this plugin only for libraries,
 
 ## Goals
 Available goals:
-* copy-classes: Copy classes to generated-sources
+* **copy-classes**: Copy classes to generated-sources
   (See [[Getting Started]])
-* copy-test-classes: Copy classes to generated-test-sources
+* **copy-test-classes**: Copy classes to generated-test-sources
   (See [[How to: Copy classes for test only]])
 
 ## Limitations
