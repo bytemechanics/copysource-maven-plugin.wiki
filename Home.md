@@ -7,9 +7,9 @@ _**IMPORTANT NOTE: We strongly recommends to use this plugin only for libraries,
 ## Goals
 Available goals:
 * copy-classes: Copy classes to generated-sources
-  (See [Getting Started](wiki/Getting Started))
+  (See [[Getting Started]])
 * copy-test-classes: Copy classes to generated-test-sources
-  (See [How to: Copy classes for test only](wiki/How to: Copy classes for test only))
+  (See [[How to: Copy classes for test only]])
 
 ## Limitations
 Copy-source works repackaging source classes and adding as generated-sources, this approach simplifies the plugin source and allow to see the source classes to the developer, but at the same time has some drawbacks:
