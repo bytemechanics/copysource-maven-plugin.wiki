@@ -2,7 +2,7 @@
 By default the downloaded source code comes from **source** classifier but maybe in some cases its necessary to get the source from another classifier, for example from **test-source** in order to copy a test source class.
 
 ## Solution
-Since v1.2.0 you can copy this classes using other classifiers just adding at the end of the maven coordinate.
+Since v1.3.0 you can copy this classes using other classifiers just adding at the end of the maven coordinate.
 Example:
 ```xml
 (...)
