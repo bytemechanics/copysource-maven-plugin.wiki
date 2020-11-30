@@ -8,7 +8,7 @@ To use the copy-source plugin follow the next steps:
       (...)
       <plugin>
          <groupId>org.bytemechanics.maven</groupId>
-         <artifactId>copyclasses-maven-plugin</artifactId>
+         <artifactId>copysource-maven-plugin</artifactId>
          <version>0.1.0-SNAPSHOT</version>
       </plugin>
       (...)
@@ -25,7 +25,7 @@ To use the copy-source plugin follow the next steps:
       (...)
       <plugin>
          <groupId>org.bytemechanics.maven</groupId>
-         <artifactId>copyclasses-maven-plugin</artifactId>
+         <artifactId>copysource-maven-plugin</artifactId>
          <version>0.1.0-SNAPSHOT</version>
          <executions>
             <execution>
@@ -48,7 +48,7 @@ To use the copy-source plugin follow the next steps:
       (...)
       <plugin>
          <groupId>org.bytemechanics.maven</groupId>
-         <artifactId>copyclasses-maven-plugin</artifactId>
+         <artifactId>copysource-maven-plugin</artifactId>
          <version>0.1.0-SNAPSHOT</version>
          <executions>
             <execution>
